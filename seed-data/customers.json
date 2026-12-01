@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Kovács Anna",
+    "email": "anna.kovacs@example.hu",
+    "phone": "+36301112233",
+    "city": "Budapest",
+    "address": "Kossuth Lajos utca 12."
+  },
+  {
+    "name": "Tóth Béla",
+    "email": "bela.toth@example.hu",
+    "phone": "+36202223344",
+    "city": "Szeged",
+    "address": "Tisza Lajos körút 45."
+  },
+  {
+    "name": "Horváth Eszter",
+    "email": "eszter.horvath@example.hu",
+    "phone": "+36703334455",
+    "city": "Pécs",
+    "address": "Rákóczi út 8."
+  },
+  {
+    "name": "Varga Gábor",
+    "email": "gabor.varga@example.hu",
+    "phone": "+36304445566",
+    "city": "Debrecen",
+    "address": "Piac utca 21."
+  },
+  {
+    "name": "Németh Kata",
+    "email": "kata.nemeth@example.hu",
+    "phone": "+36205556677",
+    "city": "Győr",
+    "address": "Baross Gábor út 33."
+  },
+  {
+    "name": "Molnár Zoltán",
+    "email": "zoltan.molnar@example.hu",
+    "phone": "+36706667788",
+    "city": "Miskolc",
+    "address": "Széchenyi István utca 19."
+  },
+  {
+    "name": "Farkas Júlia",
+    "email": "julia.farkas@example.hu",
+    "phone": "+36307778899",
+    "city": "Kecskemét",
+    "address": "Rákóczi út 14."
+  },
+  {
+    "name": "Balogh Péter",
+    "email": "peter.balogh@example.hu",
+    "phone": "+36208889900",
+    "city": "Székesfehérvár",
+    "address": "Fő utca 6."
+  }
+]

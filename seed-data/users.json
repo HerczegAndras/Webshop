@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Kiss Admin",
+    "email": "admin@webshop.hu",
+    "password": "AdminPassword123!",
+    "role": "admin"
+  },
+  {
+    "name": "Nagy Dolgozó",
+    "email": "dolgozo1@webshop.hu",
+    "password": "DolgozoPassword123!",
+    "role": "user"
+  },
+  {
+    "name": "Szabó Raktáros",
+    "email": "raktaros@webshop.hu",
+    "password": "RaktarPassword123!",
+    "role": "user"
+  }
+]

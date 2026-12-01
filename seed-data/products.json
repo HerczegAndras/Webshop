@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Vezeték nélküli egér",
+    "price": 8990,
+    "stock": 25,
+    "category": "Periféria",
+    "description": "Ergonomikus, 2.4 GHz-es optikai egér."
+  },
+  {
+    "name": "Mechanikus billentyűzet",
+    "price": 24990,
+    "stock": 12,
+    "category": "Periféria",
+    "description": "Háttérvilágított mechanikus billentyűzet magyar kiosztással."
+  },
+  {
+    "name": "27 colos IPS monitor",
+    "price": 79990,
+    "stock": 8,
+    "category": "Monitor",
+    "description": "Full HD felbontású IPS monitor vékony kávával."
+  },
+  {
+    "name": "USB-C dokkolóállomás",
+    "price": 19990,
+    "stock": 15,
+    "category": "Kiegészítő",
+    "description": "HDMI, USB 3.0 és PD töltési támogatással."
+  },
+  {
+    "name": "Zajszűrős fejhallgató",
+    "price": 44990,
+    "stock": 10,
+    "category": "Audio",
+    "description": "Bluetooth-os fejhallgató aktív zajszűréssel."
+  },
+  {
+    "name": "1 TB NVMe SSD",
+    "price": 28990,
+    "stock": 30,
+    "category": "Tároló",
+    "description": "Gyors belső M.2 NVMe SSD meghajtó."
+  },
+  {
+    "name": "Webkamera 1080p",
+    "price": 14990,
+    "stock": 18,
+    "category": "Periféria",
+    "description": "Beépített mikrofonnal ellátott full HD webkamera."
+  },
+  {
+    "name": "24 colos irodai monitor",
+    "price": 54990,
+    "stock": 14,
+    "category": "Monitor",
+    "description": "Állítható magasságú monitor otthoni és irodai munkához."
+  },
+  {
+    "name": "Hordozható hangszóró",
+    "price": 16990,
+    "stock": 20,
+    "category": "Audio",
+    "description": "Vízálló Bluetooth hangszóró hosszú üzemidővel."
+  },
+  {
+    "name": "Külső 2 TB HDD",
+    "price": 26990,
+    "stock": 9,
+    "category": "Tároló",
+    "description": "USB 3.0 külső merevlemez biztonsági mentésekhez."
+  }
+]
